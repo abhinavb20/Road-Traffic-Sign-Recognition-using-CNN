@@ -124,8 +124,8 @@ Features:
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/Road-Traffic-Sign-Recognition.git
-cd Road-Traffic-Sign-Recognition
+git clone https://github.com/abhinavb20/Road-Traffic-Sign-Recognition-using-CNN.git
+cd Road-Traffic-Sign-Recognition-using-CNN
 ```
 
 ### Install Dependencies
