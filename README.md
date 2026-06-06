@@ -181,12 +181,11 @@ python interface.py
 
 ---
 
-## 📸 Application Screenshots
+## 📸 Project Demo
 
-<p align="center">
-  <img src="images/home-screen.png" width="45%" />
-  <img src="images/prediction-screen.png" width="45%" />
-</p>
+| Home Screen | Prediction Interface |
+|-------------|---------------------|
+| ![](images/home-screen.png) | ![](images/prediction-screen.png) |
 
 ## 🔮 Future Enhancements
 
